@@ -14,11 +14,11 @@
    - Navigate to the main directory
    - gradle clean war
    - The war is located in build/lib
-   - Deploy this war [(See Deploy Instructions)](https://github.com/secdec/attack-surface-detector-burp/wiki/Installation)
+   - Deploy this war [(See Deploy Instructions)](https://github.com/secdec/threat-vector-questionnaire/wiki/Deploying-the-Application)
 2. Building Threat-Vector-Questionnaire **Validate** war files
    - Navigate to src/main/resource and open application.yml
    - Set ‘ddl-auto:  create’ to ‘ddl-auto: validate’
    - Navigate to the main directory
    - gradle clean war
    - The war is located in build/lib
-   - Deploy this war [(See Deploy Instructions)](https://github.com/secdec/attack-surface-detector-burp/wiki/Installation)
+   - Deploy this war [(See Deploy Instructions)](https://github.com/secdec/threat-vector-questionnaire/wiki/Deploying-the-Application)
