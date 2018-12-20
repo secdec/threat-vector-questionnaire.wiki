@@ -12,7 +12,7 @@ The Threa-Vector-Questionnaire uses advanced natural language processing techniq
 ### Quick Start
 
 1. [Environment installation](https://github.com/secdec/attack-surface-detector-burp/wiki/Installation)
-2. [Application deployment](https://github.com/secdec/attack-surface-detector-burp/wiki/Source-Code-Configuration)
-3. [Building from source](https://github.com/secdec/attack-surface-detector-burp/wiki/Target-URL-Configuration)
+2. [Building from source](https://github.com/secdec/attack-surface-detector-burp/wiki/Target-URL-Configuration)
+3. [Application deployment](https://github.com/secdec/attack-surface-detector-burp/wiki/Source-Code-Configuration) 
 
 
