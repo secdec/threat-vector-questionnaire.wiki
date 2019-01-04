@@ -1,7 +1,7 @@
 [[resources/TV-Logo.png]]
 ## Introduction
 
-The Threat-Vector-Questionnaire is an interactive GUI used to capture the architectural knowledge. This functionality provides the developers with an interactive and easy to use GUI to capture the design knowledge (security patterns as well as technical design decisions) around security architecture of the application.
+Threat-Vector-Questionnaire is used in the generation of threats in early phases of the system when there is no source code. To achieve this capability, we have developed and reviewed a large set of questions that the user needs to answer. Based on the answers to these questions, we will generate a set of relevant threats.
 
 ## What is the Threat-Vector-Questionnaire? 
 
