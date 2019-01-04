@@ -1,0 +1,2 @@
+### Accessing the Web Application
+After [deploying your application](https://github.com/secdec/threat-vector-questionnaire/wiki/Deploying-the-Application) ; please navigate to http://`<ipaddress>`:8080/threatQuestionnaire/ where `<ipaddress>` is the corresponding ip address of the server
