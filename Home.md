@@ -1,7 +1,7 @@
 [[resources/TV-Logo.png]]
 ## Introduction
 
-Threat-Vector-Questionnaire is used in the generation of threats in early phases of the system when there is no source code. To achieve this capability, we have developed and reviewed a large set of questions that the user needs to answer. Based on the answers to these questions, we will generate a set of relevant threats.
+The Threat-Vector-Questionnaire is used in the generation of threats in early phases of system development when there is no source code. To achieve this capability, we have developed and reviewed a large set of questions that the user needs to answer. Based on the answers to these questions, a set of relevant threats is generated.
 
 ## What is the Threat-Vector-Questionnaire? 
 
